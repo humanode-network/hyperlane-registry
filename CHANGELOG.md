@@ -1,5 +1,12 @@
 # @humanode-hyperlane/registry
 
+## 1026.4.1
+
+### Patch Changes
+
+- The warp routes `HmndUsdcLp/base-humanode` and `HmndUsdcLp/basesepolia-humanodetestnet5`: the LP token of the HMND/USDC Uniswap V2 pair on Base, locked on Base, with the synthetic `HMND-USDC-LP` on Humanode.
+- `base` and `basesepolia` for Base's 0.2-second blocks: 15 confirmations, and a `reorgPeriod` of 100 blocks on Base and 10 on Base Sepolia. `base` gains the RPC `https://base-rpc.publicnode.com`.
+
 ## 1026.4.0
 
 ### Minor Changes
