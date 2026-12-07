@@ -53,6 +53,10 @@ jobs:
         uses: ./.github/actions/pnpm-cache
       - name: test
         run: pnpm run test:unit
+        env:
+          # The tests read this repository through the GitHub API, which gives
+          # a runner's shared address few requests without a token.
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: validate-file-path
         run: |
