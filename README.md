@@ -19,7 +19,7 @@ The addresses are those of our deployment, not Hyperlane's: on Base, for example
 
 ### Warp routes
 
-The HMND and USDC routes between Humanode and Base, under `deployments/warp_routes/` ([its README](deployments/warp_routes/README.md)).
+The HMND and USDC routes between Humanode and Base, and the route of the HMND/USDC pool's LP token on Base, under `deployments/warp_routes/` ([its README](deployments/warp_routes/README.md)).
 
 ## The package
 

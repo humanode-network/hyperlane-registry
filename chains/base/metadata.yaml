@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../schema.json
 blocks:
-  confirmations: 3
+  confirmations: 15
   estimateBlockTime: 2
-  reorgPeriod: 10
+  reorgPeriod: 100
 chainId: 8453
 deployer:
   name: Humanode
@@ -21,6 +21,7 @@ rpcUrls:
   - http: https://mainnet.base.org
   - http: https://base.gateway.tenderly.co
   - http: https://base-pokt.nodies.app
+  - http: https://base-rpc.publicnode.com
 technicalStack: opstack
 index:
   from: 62115089

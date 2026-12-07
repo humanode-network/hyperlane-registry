@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0xb6c4A6e2F4aF213FCe8b3e48396a488486288553"
+    chainName: basesepolia
+    collateralAddressOrDenom: "0x36Bfe2A4c7369C2824b71c254194643ac32BF6eA"
+    connections:
+      - token: ethereum|humanodetestnet5|0x8787e3d9326fFaB9d3301a307533AcF182b8dB48
+    decimals: 18
+    name: Uniswap V2
+    standard: EvmHypCollateral
+    symbol: UNI-V2
+    tokenType: collateral
+  - addressOrDenom: "0x8787e3d9326fFaB9d3301a307533AcF182b8dB48"
+    chainName: humanodetestnet5
+    connections:
+      - token: ethereum|basesepolia|0xb6c4A6e2F4aF213FCe8b3e48396a488486288553
+    decimals: 18
+    name: HMND-USDC LP (Base)
+    standard: EvmHypSynthetic
+    symbol: HMND-USDC-LP
+    tokenType: synthetic

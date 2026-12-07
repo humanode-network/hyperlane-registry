@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../schema.json
 blocks:
-  confirmations: 1
+  confirmations: 15
   estimateBlockTime: 2
-  reorgPeriod: 1
+  reorgPeriod: 10
 chainId: 84532
 deployer:
   name: Humanode

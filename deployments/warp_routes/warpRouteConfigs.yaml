@@ -39,6 +39,48 @@ HMND/basesepolia-humanodetestnet5:
       standard: EvmHypNative
       symbol: HMND
       tokenType: native
+HmndUsdcLp/base-humanode:
+  tokens:
+    - addressOrDenom: "0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2"
+      chainName: base
+      collateralAddressOrDenom: "0xC893723cC140e26B9613Fd3A2f94b9B73f46fb90"
+      connections:
+        - token: ethereum|humanode|0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2
+      decimals: 18
+      name: Uniswap V2
+      standard: EvmHypCollateral
+      symbol: UNI-V2
+      tokenType: collateral
+    - addressOrDenom: "0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2"
+      chainName: humanode
+      connections:
+        - token: ethereum|base|0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2
+      decimals: 18
+      name: HMND-USDC LP (Base)
+      standard: EvmHypSynthetic
+      symbol: HMND-USDC-LP
+      tokenType: synthetic
+HmndUsdcLp/basesepolia-humanodetestnet5:
+  tokens:
+    - addressOrDenom: "0xb6c4A6e2F4aF213FCe8b3e48396a488486288553"
+      chainName: basesepolia
+      collateralAddressOrDenom: "0x36Bfe2A4c7369C2824b71c254194643ac32BF6eA"
+      connections:
+        - token: ethereum|humanodetestnet5|0x8787e3d9326fFaB9d3301a307533AcF182b8dB48
+      decimals: 18
+      name: Uniswap V2
+      standard: EvmHypCollateral
+      symbol: UNI-V2
+      tokenType: collateral
+    - addressOrDenom: "0x8787e3d9326fFaB9d3301a307533AcF182b8dB48"
+      chainName: humanodetestnet5
+      connections:
+        - token: ethereum|basesepolia|0xb6c4A6e2F4aF213FCe8b3e48396a488486288553
+      decimals: 18
+      name: HMND-USDC LP (Base)
+      standard: EvmHypSynthetic
+      symbol: HMND-USDC-LP
+      tokenType: synthetic
 USDC/base-humanode:
   tokens:
     - addressOrDenom: "0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261"

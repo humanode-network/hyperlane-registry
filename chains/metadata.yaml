@@ -1,9 +1,9 @@
 # AUTO-GENERATED; DO NOT EDIT MANUALLY
 base:
   blocks:
-    confirmations: 3
+    confirmations: 15
     estimateBlockTime: 2
-    reorgPeriod: 10
+    reorgPeriod: 100
   chainId: 8453
   deployer:
     name: Humanode
@@ -24,12 +24,13 @@ base:
     - http: https://mainnet.base.org
     - http: https://base.gateway.tenderly.co
     - http: https://base-pokt.nodies.app
+    - http: https://base-rpc.publicnode.com
   technicalStack: opstack
 basesepolia:
   blocks:
-    confirmations: 1
+    confirmations: 15
     estimateBlockTime: 2
-    reorgPeriod: 1
+    reorgPeriod: 10
   chainId: 84532
   deployer:
     name: Humanode

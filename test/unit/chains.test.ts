@@ -132,7 +132,10 @@ describe('Chain metadata', () => {
       if (!metadata.isTestnet) {
         it(`${chain} metadata has reorgPeriod set if technicalStack is opstack`, () => {
           if (metadata.technicalStack === ChainTechnicalStack.OpStack) {
-            if (chain === 'base' || chain === 'optimism') {
+            if (chain === 'base') {
+              // Base makes a block every 0.2 seconds; our validators sign about 20 seconds deep.
+              expect(metadata.blocks?.reorgPeriod).to.equal(100);
+            } else if (chain === 'optimism') {
               expect(metadata.blocks?.reorgPeriod).to.equal(10);
             } else if (chain === 'aevo') {
               // Aevo has 10-second blocks; the deployment policy waits 30 seconds.
