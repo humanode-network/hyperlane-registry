@@ -1,5 +1,11 @@
 # @humanode-hyperlane/registry
 
+## 1026.4.2
+
+### Patch Changes
+
+- The warp routes `HMND/base-humanode` and `USDC/base-humanode` name their tokens' CoinGecko IDs, `humanode` and `usd-coin`, so that what reads the registry can price them. `HmndUsdcLp/base-humanode` has none, CoinGecko listing no LP token of a Uniswap pair, and neither have the testnet routes, whose tokens have no price.
+
 ## 1026.4.1
 
 ### Patch Changes
