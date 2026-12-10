@@ -21,7 +21,7 @@ HMND/base-humanode:
       logoURI: /deployments/warp_routes/HMND/logo.png
       name: Humanode
       standard: EvmHypNative
-      symbol: HMND
+      symbol: eHMND
       tokenType: native
 HMND/basesepolia-humanodetestnet5:
   tokens:
@@ -43,7 +43,7 @@ HMND/basesepolia-humanodetestnet5:
       logoURI: /deployments/warp_routes/HMND/logo.png
       name: Humanode
       standard: EvmHypNative
-      symbol: HMND
+      symbol: eHMND
       tokenType: native
 HmndUsdcLp/base-humanode:
   tokens:
@@ -54,9 +54,9 @@ HmndUsdcLp/base-humanode:
         - token: ethereum|humanode|0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2
       decimals: 18
       logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png
-      name: Uniswap V2
+      name: HMND-USDC LP
       standard: EvmHypCollateral
-      symbol: UNI-V2
+      symbol: HMND-USDC-LP
       tokenType: collateral
     - addressOrDenom: "0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2"
       chainName: humanode
@@ -64,7 +64,7 @@ HmndUsdcLp/base-humanode:
         - token: ethereum|base|0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2
       decimals: 18
       logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png
-      name: HMND-USDC LP (Base)
+      name: HMND-USDC LP
       standard: EvmHypSynthetic
       symbol: HMND-USDC-LP
       tokenType: synthetic
@@ -77,9 +77,9 @@ HmndUsdcLp/basesepolia-humanodetestnet5:
         - token: ethereum|humanodetestnet5|0x8787e3d9326fFaB9d3301a307533AcF182b8dB48
       decimals: 18
       logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png
-      name: Uniswap V2
+      name: HMND-USDC LP
       standard: EvmHypCollateral
-      symbol: UNI-V2
+      symbol: HMND-USDC-LP
       tokenType: collateral
     - addressOrDenom: "0x8787e3d9326fFaB9d3301a307533AcF182b8dB48"
       chainName: humanodetestnet5
@@ -87,7 +87,7 @@ HmndUsdcLp/basesepolia-humanodetestnet5:
         - token: ethereum|basesepolia|0xb6c4A6e2F4aF213FCe8b3e48396a488486288553
       decimals: 18
       logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png
-      name: HMND-USDC LP (Base)
+      name: HMND-USDC LP
       standard: EvmHypSynthetic
       symbol: HMND-USDC-LP
       tokenType: synthetic
@@ -125,7 +125,7 @@ USDC/basesepolia-humanodetestnet5:
         - token: ethereum|humanodetestnet5|0x73e4C2258bF9428A0db2c7865A02D4e25488c6fE
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
-      name: USDC
+      name: USD Coin
       standard: EvmHypCollateral
       symbol: USDC
       tokenType: collateral

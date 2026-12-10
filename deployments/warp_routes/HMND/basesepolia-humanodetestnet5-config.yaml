@@ -17,6 +17,6 @@ tokens:
     decimals: 18
     name: Humanode
     standard: EvmHypNative
-    symbol: HMND
+    symbol: eHMND
     tokenType: native
     logoURI: /deployments/warp_routes/HMND/logo.png

@@ -6,7 +6,7 @@ tokens:
     connections:
       - token: ethereum|humanodetestnet5|0x73e4C2258bF9428A0db2c7865A02D4e25488c6fE
     decimals: 6
-    name: USDC
+    name: USD Coin
     standard: EvmHypCollateral
     symbol: USDC
     tokenType: collateral

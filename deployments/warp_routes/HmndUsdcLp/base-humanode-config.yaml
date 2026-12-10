@@ -6,9 +6,9 @@ tokens:
     connections:
       - token: ethereum|humanode|0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2
     decimals: 18
-    name: Uniswap V2
+    name: HMND-USDC LP
     standard: EvmHypCollateral
-    symbol: UNI-V2
+    symbol: HMND-USDC-LP
     tokenType: collateral
     logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png
   - addressOrDenom: "0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2"
@@ -16,7 +16,7 @@ tokens:
     connections:
       - token: ethereum|base|0x684B21ccBB681062Dd1Bf07B660b1CA882C84Ac2
     decimals: 18
-    name: HMND-USDC LP (Base)
+    name: HMND-USDC LP
     standard: EvmHypSynthetic
     symbol: HMND-USDC-LP
     tokenType: synthetic

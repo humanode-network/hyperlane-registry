@@ -15,7 +15,7 @@ name: humanode
 nativeToken:
   decimals: 18
   name: Humanode
-  symbol: HMND
+  symbol: eHMND
 protocol: ethereum
 rpcUrls:
   - http: https://explorer-rpc-http.mainnet.stages.humanode.io
