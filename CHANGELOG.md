@@ -1,5 +1,11 @@
 # @humanode-hyperlane/registry
 
+## 1026.4.4
+
+### Patch Changes
+
+- The tokens are shown by the names the bridge uses, on mainnet and testnet alike: HMND on Humanode as `eHMND`, the native token of Humanode's EVM, with `humanode` and `humanodetestnet5` naming their native token so too; the LP token on both sides as `HMND-USDC LP` / `HMND-USDC-LP`, where on Base it is the pair itself, `Uniswap V2` / `UNI-V2`; Base Sepolia's test USDC as `USD Coin`, as on mainnet. The contracts keep their own names, which wallets show.
+
 ## 1026.4.3
 
 ### Patch Changes
