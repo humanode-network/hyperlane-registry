@@ -1,5 +1,12 @@
 # @humanode-hyperlane/registry
 
+## 1026.4.3
+
+### Patch Changes
+
+- Every warp route names its tokens' logo, `logoURI`, with the image beside the route's records: USDC's `deployments/warp_routes/USDC/logo.svg`, HMND's `deployments/warp_routes/HMND/logo.png`, and the HMND-USDC LP token's `deployments/warp_routes/HmndUsdcLp/logo.png`, the HMND and USDC marks halved side by side in one circle.
+- The package ships the routes' logos, as it ships the chains', so that an app serves them itself.
+
 ## 1026.4.2
 
 ### Patch Changes
