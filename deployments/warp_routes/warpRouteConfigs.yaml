@@ -3,6 +3,7 @@ HMND/base-humanode:
   tokens:
     - addressOrDenom: "0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516"
       chainName: base
+      coinGeckoId: humanode
       connections:
         - token: ethereum|humanode|0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516
       decimals: 18
@@ -12,6 +13,7 @@ HMND/base-humanode:
       tokenType: synthetic
     - addressOrDenom: "0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516"
       chainName: humanode
+      coinGeckoId: humanode
       connections:
         - token: ethereum|base|0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516
       decimals: 18
@@ -85,6 +87,7 @@ USDC/base-humanode:
   tokens:
     - addressOrDenom: "0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261"
       chainName: base
+      coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       connections:
         - token: ethereum|humanode|0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261
@@ -95,6 +98,7 @@ USDC/base-humanode:
       tokenType: collateral
     - addressOrDenom: "0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261"
       chainName: humanode
+      coinGeckoId: usd-coin
       connections:
         - token: ethereum|base|0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261
       decimals: 6

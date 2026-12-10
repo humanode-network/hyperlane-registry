@@ -10,6 +10,7 @@ tokens:
     standard: EvmHypCollateral
     symbol: USDC
     tokenType: collateral
+    coinGeckoId: usd-coin
   - addressOrDenom: "0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261"
     chainName: humanode
     connections:
@@ -19,3 +20,4 @@ tokens:
     standard: EvmHypSynthetic
     symbol: USDC
     tokenType: synthetic
+    coinGeckoId: usd-coin

@@ -9,6 +9,7 @@ tokens:
     standard: EvmHypSynthetic
     symbol: HMND
     tokenType: synthetic
+    coinGeckoId: humanode
   - addressOrDenom: "0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516"
     chainName: humanode
     connections:
@@ -18,3 +19,4 @@ tokens:
     standard: EvmHypNative
     symbol: HMND
     tokenType: native
+    coinGeckoId: humanode
