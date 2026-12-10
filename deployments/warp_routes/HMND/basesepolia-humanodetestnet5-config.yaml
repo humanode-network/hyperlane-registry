@@ -9,6 +9,7 @@ tokens:
     standard: EvmHypSynthetic
     symbol: HMND
     tokenType: synthetic
+    logoURI: /deployments/warp_routes/HMND/logo.png
   - addressOrDenom: "0xd440EEaa44e7A50aBc49AE5885b0733d503D7B2B"
     chainName: humanodetestnet5
     connections:
@@ -18,3 +19,4 @@ tokens:
     standard: EvmHypNative
     symbol: HMND
     tokenType: native
+    logoURI: /deployments/warp_routes/HMND/logo.png

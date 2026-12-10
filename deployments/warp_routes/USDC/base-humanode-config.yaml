@@ -11,6 +11,7 @@ tokens:
     symbol: USDC
     tokenType: collateral
     coinGeckoId: usd-coin
+    logoURI: /deployments/warp_routes/USDC/logo.svg
   - addressOrDenom: "0x5C8bc53997995fCAc85586Fc5516db8Ebc5F0261"
     chainName: humanode
     connections:
@@ -21,3 +22,4 @@ tokens:
     symbol: USDC
     tokenType: synthetic
     coinGeckoId: usd-coin
+    logoURI: /deployments/warp_routes/USDC/logo.svg

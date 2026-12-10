@@ -10,6 +10,7 @@ tokens:
     symbol: HMND
     tokenType: synthetic
     coinGeckoId: humanode
+    logoURI: /deployments/warp_routes/HMND/logo.png
   - addressOrDenom: "0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516"
     chainName: humanode
     connections:
@@ -20,3 +21,4 @@ tokens:
     symbol: HMND
     tokenType: native
     coinGeckoId: humanode
+    logoURI: /deployments/warp_routes/HMND/logo.png

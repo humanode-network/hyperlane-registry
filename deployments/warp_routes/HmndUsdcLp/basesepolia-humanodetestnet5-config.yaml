@@ -10,6 +10,7 @@ tokens:
     standard: EvmHypCollateral
     symbol: UNI-V2
     tokenType: collateral
+    logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png
   - addressOrDenom: "0x8787e3d9326fFaB9d3301a307533AcF182b8dB48"
     chainName: humanodetestnet5
     connections:
@@ -19,3 +20,4 @@ tokens:
     standard: EvmHypSynthetic
     symbol: HMND-USDC-LP
     tokenType: synthetic
+    logoURI: /deployments/warp_routes/HmndUsdcLp/logo.png

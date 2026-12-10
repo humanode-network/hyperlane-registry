@@ -129,6 +129,15 @@ function createWarpConfigFiles() {
     const stat = fs.statSync(`${inDirPath}`);
     if (!stat.isDirectory()) continue;
 
+    // The route's token logos, logo.<ext>, which its records' logoURI names: shipped in the
+    // package, as the chains' logos are, so that an app serves them itself instead of fetching
+    // them from the repository
+    for (const logoFile of fs.readdirSync(inDirPath)) {
+      if (!/^(darkmode-)?logo\.(svg|png|jpe?g|webp)$/.test(logoFile)) continue;
+      fs.mkdirSync(assetOutPath, { recursive: true });
+      fs.copyFileSync(`${inDirPath}/${logoFile}`, `${assetOutPath}/${logoFile}`);
+    }
+
     // Inner loop for individual warp route configs
     for (const warpFile of fs.readdirSync(inDirPath)) {
       if (!warpFile.endsWith('config.yaml')) continue;
