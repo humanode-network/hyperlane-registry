@@ -50,8 +50,8 @@
   },
   "devDependencies": {
     "@faker-js/faker": "^10.5.0",
-    "@humanode-hyperlane/sdk": "1045.2.0",
-    "@humanode-hyperlane/utils": "1045.2.0",
+    "@humanode-hyperlane/sdk": "1045.2.10",
+    "@humanode-hyperlane/utils": "1045.2.10",
     "@types/chai-as-promised": "^8.0.2",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.1.2",

@@ -9,7 +9,7 @@
           "$ref": "#/definitions/__schema0"
         },
         "options": {
-          "$ref": "#/definitions/__schema14"
+          "$ref": "#/definitions/__schema16"
         }
       },
       "required": [
@@ -134,11 +134,27 @@
             "minLength": 1,
             "description": "The name of the token"
           },
+          "displaySymbol": {
+            "description": "A symbol to show for the token in place of its own, which stays in symbol: a label for display only, never passed to wallets or matched on",
+            "allOf": [
+              {
+                "$ref": "#/definitions/__schema4"
+              }
+            ]
+          },
+          "displayName": {
+            "description": "A name to show for the token in place of its own, which stays in name: a label for display only, never passed to wallets or matched on",
+            "allOf": [
+              {
+                "$ref": "#/definitions/__schema5"
+              }
+            ]
+          },
           "addressOrDenom": {
             "description": "The address or denom; null config values are normalized to an empty string for native tokens",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema4"
+                "$ref": "#/definitions/__schema6"
               }
             ]
           },
@@ -146,7 +162,7 @@
             "description": "The address or denom of the collateralized token",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema5"
+                "$ref": "#/definitions/__schema7"
               }
             ]
           },
@@ -154,7 +170,7 @@
             "description": "The address or denom of the token for IGP payments",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema6"
+                "$ref": "#/definitions/__schema8"
               }
             ]
           },
@@ -162,7 +178,7 @@
             "description": "The URI of the token logo",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema7"
+                "$ref": "#/definitions/__schema9"
               }
             ]
           },
@@ -170,7 +186,7 @@
             "description": "The list of token connections (e.g. warp or IBC)",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema8"
+                "$ref": "#/definitions/__schema10"
               }
             ]
           },
@@ -178,7 +194,7 @@
             "description": "The CoinGecko id of the token, used for price lookups",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema9"
+                "$ref": "#/definitions/__schema11"
               }
             ]
           },
@@ -186,7 +202,7 @@
             "description": "The scaling factor of the token",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema10"
+                "$ref": "#/definitions/__schema12"
               }
             ]
           },
@@ -194,7 +210,7 @@
             "description": "Unique warp route identifier, used to disambiguate tokens that share the same addressOrDenom on the same chain (e.g. M0 Portal tokens)",
             "allOf": [
               {
-                "$ref": "#/definitions/__schema13"
+                "$ref": "#/definitions/__schema15"
               }
             ]
           }
@@ -247,6 +263,14 @@
       "maximum": 9007199254740991
     },
     "__schema4": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema5": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema6": {
       "anyOf": [
         {
           "type": "string",
@@ -257,18 +281,18 @@
         }
       ]
     },
-    "__schema5": {
-      "type": "string",
-      "minLength": 1
-    },
-    "__schema6": {
-      "type": "string",
-      "minLength": 1
-    },
     "__schema7": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "__schema8": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema9": {
+      "type": "string"
+    },
+    "__schema10": {
       "type": "array",
       "items": {
         "anyOf": [
@@ -360,10 +384,10 @@
         ]
       }
     },
-    "__schema9": {
+    "__schema11": {
       "type": "string"
     },
-    "__schema10": {
+    "__schema12": {
       "anyOf": [
         {
           "type": "integer",
@@ -394,10 +418,10 @@
           "type": "object",
           "properties": {
             "numerator": {
-              "$ref": "#/definitions/__schema11"
+              "$ref": "#/definitions/__schema13"
             },
             "denominator": {
-              "$ref": "#/definitions/__schema11"
+              "$ref": "#/definitions/__schema13"
             }
           },
           "required": [
@@ -408,14 +432,14 @@
         }
       ]
     },
-    "__schema11": {
+    "__schema13": {
       "allOf": [
         {
-          "$ref": "#/definitions/__schema12"
+          "$ref": "#/definitions/__schema14"
         }
       ]
     },
-    "__schema12": {
+    "__schema14": {
       "anyOf": [
         {
           "anyOf": [
@@ -434,24 +458,24 @@
         }
       ]
     },
-    "__schema13": {
+    "__schema15": {
       "type": "string",
       "minLength": 1
     },
-    "__schema14": {
+    "__schema16": {
       "type": "object",
       "properties": {
         "localFeeConstants": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema17"
             }
           ]
         },
         "interchainFeeConstants": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema17"
             }
           ]
         },
@@ -478,14 +502,14 @@
           "description": "Sealevel-specific options for this warp route.",
           "allOf": [
             {
-              "$ref": "#/definitions/__schema16"
+              "$ref": "#/definitions/__schema18"
             }
           ]
         }
       },
       "additionalProperties": false
     },
-    "__schema15": {
+    "__schema17": {
       "type": "array",
       "items": {
         "type": "object",
@@ -522,21 +546,21 @@
         "additionalProperties": false
       }
     },
-    "__schema16": {
+    "__schema18": {
       "type": "object",
       "properties": {
         "altAddresses": {
           "description": "Sealevel Address Lookup Table addresses per chain. `core` is the chain-shared ALT; `warpSpecific` lists the warp-route-specific ALTs.",
           "allOf": [
             {
-              "$ref": "#/definitions/__schema17"
+              "$ref": "#/definitions/__schema19"
             }
           ]
         }
       },
       "additionalProperties": false
     },
-    "__schema17": {
+    "__schema19": {
       "type": "object",
       "propertyNames": {
         "$ref": "#/definitions/__schema1"
@@ -545,13 +569,13 @@
         "type": "object",
         "properties": {
           "core": {
-            "$ref": "#/definitions/__schema18"
+            "$ref": "#/definitions/__schema20"
           },
           "warpSpecific": {
             "minItems": 1,
             "type": "array",
             "items": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema20"
             }
           }
         },
@@ -562,7 +586,7 @@
         "additionalProperties": false
       }
     },
-    "__schema18": {
+    "__schema20": {
       "type": "string"
     }
   }

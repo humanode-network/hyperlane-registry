@@ -6,11 +6,12 @@ tokens:
     connections:
       - token: ethereum|humanodetestnet5|0x73e4C2258bF9428A0db2c7865A02D4e25488c6fE
     decimals: 6
-    name: USD Coin
+    name: USDC
     standard: EvmHypCollateral
     symbol: USDC
     tokenType: collateral
     logoURI: /deployments/warp_routes/USDC/logo.svg
+    displayName: USD Coin
   - addressOrDenom: "0x73e4C2258bF9428A0db2c7865A02D4e25488c6fE"
     chainName: humanodetestnet5
     connections:
