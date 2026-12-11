@@ -1,5 +1,11 @@
 # @humanode-hyperlane/registry
 
+## 1026.4.5
+
+### Patch Changes
+
+- The tokens' `name` and `symbol` are their contracts' again, on mainnet and testnet alike: the LP token on Base is `Uniswap V2` / `UNI-V2`, the pair itself, and on Humanode `HMND-USDC LP (Base)` / `HMND-USDC-LP`; Base Sepolia's test USDC is `USDC`. The labels the bridge shows them by are in the new `displayName` and `displaySymbol` (SDK 1045.2.10): `HMND-USDC LP` / `HMND-USDC-LP` for the LP token, `USD Coin` for Base Sepolia's test USDC. HMND on Humanode stays `eHMND`, the native token of Humanode's EVM, as the chains' metadata names it.
+
 ## 1026.4.4
 
 ### Patch Changes

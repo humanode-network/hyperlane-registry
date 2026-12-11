@@ -1,6 +1,6 @@
 {
   "name": "@humanode-hyperlane/registry",
-  "version": "1026.4.4",
+  "version": "1026.4.5",
   "description": "A collection of configs, artifacts, and schemas for Hyperlane",
   "keywords": [
     "Chains",
